@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="Favicon.png" type="image/x-icon">
+    <title>Chiquita | Modern & Mindful Lifestyle</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* VARIABLES DE COLOR - PALETA "LA NUEVA NOSTALGIA" */
+        :root {
+            --verde-palma: #586953;
+            --terracota: #C87959;
+            --crema: #F5F2E9;
+            --azul-sereno: #4A6D88;
+            --negro-carbon: #2B2B2B;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--crema);
+            color: var(--negro-carbon);
+            line-height: 1.6;
+        }
+
+        /* NAVEGACIÓN */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background: var(--crema);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .logo-text {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--negro-carbon);
+            text-decoration: none;
+            letter-spacing: -1px;
+        }
+
+        .logo-text img {
+            height: 50px;
+            width: auto;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--negro-carbon);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            font-weight: 400;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--terracota);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=2000') no-repeat center center/cover;
+            color: white;
+            padding: 0 10%;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            font-weight: 400;
+            max-width: 600px;
+        }
+
+        /* SECCIONES GENERALES */
+        section {
+            padding: 80px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2rem;
+            color: var(--verde-palma);
+        }
+
+        /* GRID DE IMÁGENES / MENÚ */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            color: var(--terracota);
+            margin-bottom: 10px;
+        }
+
+        /* BOTONES */
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--verde-palma);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: var(--negro-carbon);
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: var(--negro-carbon);
+            color: var(--crema);
+            text-align: center;
+            padding: 40px;
+            font-size: 0.8rem;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+            }
+            nav ul {
+                margin-top: 20px;
+            }
+            nav ul li {
+                margin: 0 10px;
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo-text"><img src="Carbon.png" alt="Logo de Chiquita"></a>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#menu">El Menú</a></li>
+            <li><a href="#comunidad">Comunidad</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="inicio">
+        <h1>Live your life. Share your story.</h1>
+        <p>Una experiencia plant-based en el corazón de Little Havana.</p>
+        <a href="#menu" class="btn">Ver la Carta</a>
+    </section>
+
+    <section id="menu">
+        <h2 class="section-title">Nuestra Cocina Consciente</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=1000" alt="Chiquita Bowl">
+                <div class="card-content">
+                    <h3>The Chiquita Bowl</h3>
+                    <p>Nuestra estrella: quinoa, camote asado, garbanzos crocantes y aguacate fresco.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1000" alt="Entradas">
+                <div class="card-content">
+                    <h3>Tostones Calle Ocho</h3>
+                    <p>Patacones crujientes con guacamole artesanal y rabanitos encurtidos.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?q=80&w=1000" alt="Coctelería">
+                <div class="card-content">
+                    <h3>Havana Spritz</h3>
+                    <p>Refrescante mezcla de vermut blanco, pomelo y romero fresco.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="comunidad" style="background-color: #EAE7DC;">
+        <h2 class="section-title">Vida Local & Eventos</h2>
+        <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+            <p>En Chiquita, el diseño y la tecnología se unen para crear espacios de conexión real. Desde campeonatos de dominó hasta noches de jazz en vivo, revive el edificio histórico con nosotros.</p>
+            <br>
+            <p><strong>Ubicación:</strong> Little Havana, Miami FL.</p>
+            <a href="#" class="btn" style="background-color: var(--azul-sereno);">Únete a la Próxima Noche</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Restaurante Chiquita. Todos los derechos reservados.</p>
+        <p style="margin-top: 10px; opacity: 0.6;">A modern & mindful lifestyle.</p>
+    </footer>
+
+</body>
+</html>
